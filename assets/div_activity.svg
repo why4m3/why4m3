@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 32" width="100%" role="img" aria-label="activity section">
+<style>
+  text {
+    font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;
+    text-rendering: geometricPrecision;
+    white-space: pre;
+  }
+  .meta { font-size: 10.5px; fill: #484f58; letter-spacing: 1.2px; }
+</style>
+<text x="12" y="21" class="meta">0x07 // ACTIVITY</text>
+<line x1="154" y1="17" x2="834" y2="17" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="154" y1="17" x2="188" y2="17" stroke="#238636" stroke-width="1.5"/>
+<text x="868" y="21" text-anchor="end" class="meta">///</text>
+</svg>

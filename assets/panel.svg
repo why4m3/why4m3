@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 192" width="100%" role="img" aria-label="whyme stack and codebase">
+<defs>
+  <clipPath id="c">
+    <rect x="0" y="0" width="880" height="192" rx="4" ry="4"/>
+  </clipPath>
+  <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#39d353" stroke-opacity="0.04" stroke-width="0.7"/>
+  </pattern>
+  <pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#000000" fill-opacity="0.24"/>
+  </pattern>
+  <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+    <feGaussianBlur stdDeviation="1.6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>
+  text {
+    font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;
+    text-rendering: geometricPrecision;
+    white-space: pre;
+  }
+  .meta { font-size: 10.5px; fill: #484f58; letter-spacing: 1.2px; }
+  .k { font-size: 11px; fill: #39d353; font-weight: 700; letter-spacing: 0.6px; }
+  .brk { font-size: 11.5px; fill: #238636; }
+  .val { font-size: 11.5px; fill: #c9d1d9; }
+  .lbl { font-size: 11.2px; fill: #c9d1d9; }
+  .pct { font-size: 10.5px; fill: #6e7681; }
+  .c1 { font-size: 11px; fill: #1f7a3f; }
+  .c2 { font-size: 11px; fill: #2ea043; }
+  .c3 { font-size: 11px; fill: #39d353; filter: url(#glow); }
+  .foot { font-size: 10.5px; fill: #6e7681; }
+  .hi { fill: #7ee787; }
+  .acc {
+    fill: #05d9e8;
+    animation: flick 6.0s steps(1, end) infinite;
+  }
+  @keyframes flick {
+    0%, 91% { fill: #39d353; }
+    92% { fill: #05d9e8; }
+    93.5% { fill: #ff2a6d; }
+    95% { fill: #39d353; }
+    100% { fill: #39d353; }
+  }
+</style>
+<g clip-path="url(#c)">
+  <rect x="0" y="0" width="880" height="192" fill="#0d1117"/>
+  <rect x="0" y="0" width="880" height="192" fill="url(#g)"/>
+
+  <!-- Corner crop marks -->
+  <path d="M12 22 L12 12 L22 12 M858 12 L868 12 L868 22 M12 170 L12 180 L22 180 M858 180 L868 180 L868 170"
+        fill="none" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Vertical divider matching banner.svg x=402 -->
+  <line x1="402" y1="22" x2="402" y2="170" stroke="#21262d" stroke-width="1"/>
+  <path d="M398 22 L406 22 M398 170 L406 170" fill="none" stroke="#238636" stroke-opacity="0.65" stroke-width="1"/>
+
+  <!-- Left column: 0x05 // STACK -->
+  <text x="26" y="34" class="meta">0x05 // STACK</text>
+  <text x="380" y="34" text-anchor="end" class="meta">///</text>
+  <line x1="26" y1="45" x2="380" y2="45" stroke="#21262d" stroke-width="1"/>
+  <line x1="26" y1="45" x2="58" y2="45" stroke="#238636" stroke-width="1.5"/>
+
+  <text x="26" y="72" class="k">LANG</text>
+  <text x="26" y="92" xml:space="preserve"><tspan class="brk">[</tspan><tspan class="val">kotlin</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">python</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">js</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">c</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">bash</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">html</tspan><tspan class="brk">]</tspan></text>
+
+  <text x="26" y="122" class="k">ENV / TOOLS</text>
+  <text x="26" y="142" xml:space="preserve"><tspan class="brk">[</tspan><tspan class="val">linux</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">android studio</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">git</tspan><tspan class="brk">]</tspan> <tspan class="brk">[</tspan><tspan class="val">shell</tspan><tspan class="brk">]</tspan></text>
+
+  <text x="26" y="170" class="foot"><tspan class="acc">&gt;</tspan> low-level kernels, routing, automation</text>
+
+  <!-- Right column: 0x06 // PROFILE -->
+  <text x="424" y="34" class="meta">0x06 // CODEBASE</text>
+  <text x="856" y="34" text-anchor="end" class="meta">///</text>
+  <line x1="424" y1="45" x2="856" y2="45" stroke="#21262d" stroke-width="1"/>
+  <line x1="424" y1="45" x2="456" y2="45" stroke="#238636" stroke-width="1.5"/>
+
+  <text x="424" y="74" xml:space="preserve"><tspan class="lbl">Python      </tspan><tspan class="c3">████████████████████████░░░░░░░░░░</tspan></text><text x="856" y="74" text-anchor="end" class="pct">72%</text><text x="424" y="95" xml:space="preserve"><tspan class="lbl">Kotlin      </tspan><tspan class="c3">████████████████████░░░░░░░░░░░░░░</tspan></text><text x="856" y="95" text-anchor="end" class="pct">60%</text><text x="424" y="116" xml:space="preserve"><tspan class="lbl">JavaScript  </tspan><tspan class="c2">██████████████████░░░░░░░░░░░░░░░░</tspan></text><text x="856" y="116" text-anchor="end" class="pct">52%</text><text x="424" y="137" xml:space="preserve"><tspan class="lbl">C / Kernel  </tspan><tspan class="c2">███████████████░░░░░░░░░░░░░░░░░░░</tspan></text><text x="856" y="137" text-anchor="end" class="pct">45%</text><text x="424" y="158" xml:space="preserve"><tspan class="lbl">Bash / Sh   </tspan><tspan class="c1">██████████████░░░░░░░░░░░░░░░░░░░░</tspan></text><text x="856" y="158" text-anchor="end" class="pct">40%</text>
+
+  <rect x="0" y="0" width="880" height="192" fill="url(#s)" pointer-events="none"/>
+</g>
+<rect x="0.5" y="0.5" width="879" height="191" rx="4" ry="4" fill="none" stroke="#21262d" stroke-width="1"/>
+</svg>
