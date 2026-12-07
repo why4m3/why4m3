@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="./assets/panel.svg" alt="stack and codebase" width="100%" />
+<img src="./assets/panel.svg?v=2" alt="stack and codebase" width="100%" />
 
 <br/>
 
